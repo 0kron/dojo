@@ -2,13 +2,13 @@
 #import "../lib/templates.typ": *
 
 // Initial Config
-#let name = "Valuación de opciones bajo Heston"
-#let sname = "Con instrumentación de la FFT"
+#let name = "Valuación de opciones bajo Heston con FFT"
+#let sname = "Proyecto final de Seminario VII"
 #let authors = (
     (
       name: "Ain Bolaños Cortés",
       affiliation: "Universidad Panamericana", 
-      email: "ain.bc@proton.me",
+      email: "0267980@up.edu.mx",
     ),
 )
 #let abstract = []
@@ -19,12 +19,27 @@
   title: [#name],
 )
 
+#set math.equation(
+  numbering: "(1.1)", 
+  supplement: "E.",
+)
+
+#show ref: it => {
+  let eq = math.equation
+  let el = it.element
+  // Skip all other references.
+  if el == none or el.func() != eq { return it }
+  // Override equation references.
+  link(el.location(), counter(eq).display(at: el.location()))
+}
+
 #show: conf.with(
   title: [#name],
   subtitle: [#sname],
   authors: authors,
   abstract: abstract,
 )
+
 #show: counter_conf
 
 #include "./sections/01-chp.typ"

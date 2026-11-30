@@ -1,6 +1,7 @@
-= Apéndice A: Desarrollo Heston
+= Ejemplo
 
-= Apéndice B: Análisis bigO de FFT
+== Implementación
 
-= Apéndice C: Código FFT
+== Resultados
 
+== Análisis

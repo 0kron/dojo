@@ -1,7 +1,2 @@
-= Ejemplo
-
-== Implementación
-
-== Resultados
-
-== Análisis
+= Valuación de opciones con FFT
+== 

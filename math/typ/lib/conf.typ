@@ -16,18 +16,21 @@
     numbering: "1",
   )
   set heading(
-    numbering: (..numbers) => {
-      let level = numbers.pos().len()
-      if (level == 1) {
-        return none
-      } else {
-        return numbering("a.", numbers.pos().at(level -1))
-      }
-    }
+    numbering: "1.",
+    // (..numbers) => {
+    //   let level = numbers.pos().len()
+    //   if (level == 1) {
+    //     return none
+    //   } else {
+    //     return numbering("1.", numbers.pos().at(level -1))
+    //   }
+    // },
+
+    supplement: "Sección",
   )
   set text(
     font: "New Computer Modern",
-    size: 9.5pt,
+    size: 11pt,
   )
   set par(justify: true)
   // ---------------------------------
@@ -38,7 +41,9 @@
     {
       align(horizon+center)[
         #text(size: 30pt)[*#title*] \ 
-        #text(size: 20pt)[*#subtitle*] \
+        \
+        #text(size: 18pt)[#subtitle] \
+        \
       ]
 
       let count = authors.len()
@@ -55,7 +60,7 @@
     }
   )
   pagebreak()
-  outline(depth: 2, title: [Contenido])
+  outline(depth: 3, title: [Contenido])
   pagebreak()
 
   doc
