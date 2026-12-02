@@ -43,11 +43,7 @@
 #show: counter_conf
 
 #include "./sections/01-chp.typ"
-#pagebreak()
 #include "./sections/02-chp.typ"
-#pagebreak()
 #include "./sections/03-chp.typ"
-#pagebreak()
 #include "./sections/04-chp.typ"
-#pagebreak()
 
