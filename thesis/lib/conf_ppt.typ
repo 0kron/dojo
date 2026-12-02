@@ -21,7 +21,7 @@
   set heading(numbering: "1.")
   set text(
     font: "New Computer Modern",
-    size: 20pt,
+    size: 18pt,
   )
   set par(justify: true)
   // ---------------------------------

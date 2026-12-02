@@ -1,0 +1,15 @@
+References
+
+Brunton, S. L., & J  Nathan Kutz. (2019). Data-driven science and engineering machine learning, dynamical systems, and control. Cambridge University Press. https://databookuw.com/databook.pdf
+
+Carr, P., & Madan, D. (1999). Option valuation using the fast Fourier transform. The Journal of Computational Finance, 2(4), 61–73. https://doi.org/10.21314/jcf.1999.043
+
+Fischer Black, & Scholes, M. (1973). The pricing of options and corporate liabilities. S.N.
+
+Gil-Pelaez, J. (1951). Note on the inversion theorem. Biometrika, 38(3/4), 481. https://doi.org/10.2307/2332598
+
+Heston, S. L. (1993). A closed-form solution for options with stochastic volatility with applications to bond and currency options. Review of Financial Studies, 6(2), 327–343. https://doi.org/10.1093/rfs/6.2.327
+
+Lord, R. (2007). Optimal Fourier inversion in semi-analytical option pricing. The Journal of Computational Finance, 10(4), 1–30. https://doi.org/10.21314/jcf.2007.171
+
+Shreve, S. E. (2004). Continuous-time models. Springer.Stein, E. M., & Stein, J. C. (1991). Stock price distributions with stochastic volatility: An analytic approach. The Review of Financial Studies, 4(4), 727–752. https://doi.org/10.1093/rfs/4.4.727
