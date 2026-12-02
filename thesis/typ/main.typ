@@ -46,4 +46,12 @@
 #include "./sections/02-chp.typ"
 #include "./sections/03-chp.typ"
 #include "./sections/04-chp.typ"
+#include "./sections/appendix.typ"
 
+#pagebreak()
+#heading(numbering: none, outlined: false)[Referencias]
+#linebreak()
+#bibliography(
+  "./refs.bib",
+  title: none,
+)
